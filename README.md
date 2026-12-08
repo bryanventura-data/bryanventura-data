@@ -20,34 +20,16 @@ Currently expanding my knowledge in Data Engineering and AWS.
 ## Technical skills
 
 **Programming & databases**
-
-![Python](https://img.shields.io/badge/Python-334155?style=flat)
-![Pandas](https://img.shields.io/badge/Pandas-334155?style=flat)
-![NumPy](https://img.shields.io/badge/NumPy-334155?style=flat)
-![MySQL](https://img.shields.io/badge/MySQL-334155?style=flat)
-![SQL](https://img.shields.io/badge/SQL-334155?style=flat)
+- Python · Pandas · NumPy · MySQL · SQL
 
 **Business intelligence & visualization**
-
-![Power BI](https://img.shields.io/badge/Power%20BI-334155?style=flat)
-![Excel](https://img.shields.io/badge/Excel-334155?style=flat)
-![DAX](https://img.shields.io/badge/DAX-334155?style=flat)
-![Power Query](https://img.shields.io/badge/Power%20Query-334155?style=flat)
-![Plotly](https://img.shields.io/badge/Plotly-334155?style=flat)
+- Power BI · Excel · DAX · Power Query · Plotly
 
 **Cloud & data engineering**
-
-![AWS](https://img.shields.io/badge/AWS-334155?style=flat)
-![Amazon S3](https://img.shields.io/badge/Amazon%20S3-334155?style=flat)
-![AWS Glue](https://img.shields.io/badge/AWS%20Glue-334155?style=flat)
-![Athena](https://img.shields.io/badge/Athena-334155?style=flat)
-![PySpark](https://img.shields.io/badge/PySpark-334155?style=flat)
-![Parquet](https://img.shields.io/badge/Parquet-334155?style=flat)
+- AWS · Amazon S3 · AWS Glue · Athena · PySpark · Parquet
 
 **Version control**
-
-![Git](https://img.shields.io/badge/Git-334155?style=flat)
-![GitHub](https://img.shields.io/badge/GitHub-334155?style=flat)
+- Git · GitHub
 
 ## Featured projects
 
